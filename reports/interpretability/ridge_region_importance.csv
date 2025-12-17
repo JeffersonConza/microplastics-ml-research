@@ -1,0 +1,22 @@
+region,class,importance_sum,importance_mean,n_points,description,importance_norm
+CH2_bending_PP_PE,fiber,2.957064501867147,0.05914129003734294,50,"Flexión CH₂ (PE, PP, otros alifáticos)",0.0630801079185445
+CH2_bending_PP_PE,film,2.4621008872080425,0.04924201774416085,50,"Flexión CH₂ (PE, PP, otros alifáticos)",0.05108748068768926
+CH2_bending_PP_PE,fragment,1.6040679330358794,0.03208135866071759,50,"Flexión CH₂ (PE, PP, otros alifáticos)",0.07484119407462653
+CH2_rocking_PE,fiber,0.6479134379293875,0.06479134379293874,10,"Balanceo CH₂, típico de PE cristalino",0.013821291203034148
+CH2_rocking_PE,film,0.6170212498500861,0.06170212498500861,10,"Balanceo CH₂, típico de PE cristalino",0.012802912077804962
+CH2_rocking_PE,fragment,0.378676871617751,0.0378676871617751,10,"Balanceo CH₂, típico de PE cristalino",0.01766797319280531
+CH_wag_PP_PE,fiber,2.2955028048961137,0.04173641463447479,55,Deformaciones C–H en PP/PE,0.04896767201687303
+CH_wag_PP_PE,film,2.3552399636804715,0.04282254479419039,55,Deformaciones C–H en PP/PE,0.04887016481921805
+CH_wag_PP_PE,fragment,0.9160732229748884,0.016655876781361607,55,Deformaciones C–H en PP/PE,0.042741340597386476
+COC_Polyesters,fiber,5.554934408733471,0.06172149343037191,90,"Estiramiento C–O–C (PET, poliésteres)",0.11849787576905768
+COC_Polyesters,film,4.181814018020816,0.04646460020023129,90,"Estiramiento C–O–C (PET, poliésteres)",0.08677075094490011
+COC_Polyesters,fragment,2.666520010341717,0.029628000114907967,90,"Estiramiento C–O–C (PET, poliésteres)",0.12441215081219117
+aromatic_CH_oop,fiber,5.483428353500303,0.0731123780466707,75,"C–H fuera de plano en anillos aromáticos (PS, PET aromático)",0.11697250840622551
+aromatic_CH_oop,film,6.274788094740785,0.08366384126321047,75,"C–H fuera de plano en anillos aromáticos (PS, PET aromático)",0.13019901713813298
+aromatic_CH_oop,fragment,1.8893924999634792,0.025191899999513056,75,"C–H fuera de plano en anillos aromáticos (PS, PET aromático)",0.08815361735041159
+fingerprint_other,fiber,26.25932360555663,0.05835405245679251,450,Resto de región fingerprint,0.5601639618819905
+fingerprint_other,film,27.4107358452145,0.06091274632269889,450,Resto de región fingerprint,0.5687603807802133
+fingerprint_other,fragment,12.388305538979015,0.02752956786439781,450,Resto de región fingerprint,0.5780026892899436
+ring_breathing_PS,fiber,3.679756839162863,0.09199392097907158,40,"Modos de anillo bencénico, poliestireno",0.07849658280427463
+ring_breathing_PS,film,4.892120698654222,0.12230301746635555,40,"Modos de anillo bencénico, poliestireno",0.10150929355204126
+ring_breathing_PS,fragment,1.5899187665978132,0.03974796916494533,40,"Modos de anillo bencénico, poliestireno",0.07418103468263536

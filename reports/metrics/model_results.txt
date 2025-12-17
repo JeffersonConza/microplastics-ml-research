@@ -1,0 +1,152 @@
+Resultados FASE 3 – Model Training (versión extendida)
+============================================================
+
+X shape: (68, 450)
+Clases: ['fiber', 'film', 'fragment']
+
+=== RandomForest ===
+CV mean accuracy: 0.6179183135704874
+Test accuracy: 0.8095238095238095
+
+Classification report:
+              precision    recall  f1-score   support
+
+       fiber      0.857     0.750     0.800         8
+        film      0.786     0.917     0.846        12
+    fragment      0.000     0.000     0.000         1
+
+    accuracy                          0.810        21
+   macro avg      0.548     0.556     0.549        21
+weighted avg      0.776     0.810     0.788        21
+
+
+=== SVM_RBF ===
+CV mean accuracy: 0.603425559947299
+Test accuracy: 0.6190476190476191
+
+Classification report:
+              precision    recall  f1-score   support
+
+       fiber      0.571     0.500     0.533         8
+        film      0.643     0.750     0.692        12
+    fragment      0.000     0.000     0.000         1
+
+    accuracy                          0.619        21
+   macro avg      0.405     0.417     0.409        21
+weighted avg      0.585     0.619     0.599        21
+
+
+=== LogReg ===
+CV mean accuracy: 0.6772068511198945
+Test accuracy: 0.7619047619047619
+
+Classification report:
+              precision    recall  f1-score   support
+
+       fiber      0.750     0.750     0.750         8
+        film      0.769     0.833     0.800        12
+    fragment      0.000     0.000     0.000         1
+
+    accuracy                          0.762        21
+   macro avg      0.506     0.528     0.517        21
+weighted avg      0.725     0.762     0.743        21
+
+
+=== LinearSVM ===
+CV mean accuracy: 0.6923583662714098
+Test accuracy: 0.8095238095238095
+
+Classification report:
+              precision    recall  f1-score   support
+
+       fiber      0.778     0.875     0.824         8
+        film      0.833     0.833     0.833        12
+    fragment      0.000     0.000     0.000         1
+
+    accuracy                          0.810        21
+   macro avg      0.537     0.569     0.552        21
+weighted avg      0.772     0.810     0.790        21
+
+
+=== Ridge ===
+CV mean accuracy: 0.6923583662714098
+Test accuracy: 0.8095238095238095
+
+Classification report:
+              precision    recall  f1-score   support
+
+       fiber      0.778     0.875     0.824         8
+        film      0.909     0.833     0.870        12
+    fragment      0.000     0.000     0.000         1
+
+    accuracy                          0.810        21
+   macro avg      0.562     0.569     0.564        21
+weighted avg      0.816     0.810     0.811        21
+
+
+=== LDA ===
+CV mean accuracy: 0.6469038208168643
+Test accuracy: 0.6666666666666666
+
+Classification report:
+              precision    recall  f1-score   support
+
+       fiber      0.667     0.500     0.571         8
+        film      0.769     0.833     0.800        12
+    fragment      0.000     0.000     0.000         1
+
+    accuracy                          0.667        21
+   macro avg      0.479     0.444     0.457        21
+weighted avg      0.694     0.667     0.675        21
+
+
+=== KNN ===
+CV mean accuracy: 0.5737812911725956
+Test accuracy: 0.6190476190476191
+
+Classification report:
+              precision    recall  f1-score   support
+
+       fiber      0.545     0.750     0.632         8
+        film      0.700     0.583     0.636        12
+    fragment      0.000     0.000     0.000         1
+
+    accuracy                          0.619        21
+   macro avg      0.415     0.444     0.423        21
+weighted avg      0.608     0.619     0.604        21
+
+
+=== GaussianNB ===
+CV mean accuracy: 0.5434782608695653
+Test accuracy: 0.5714285714285714
+
+Classification report:
+              precision    recall  f1-score   support
+
+       fiber      0.500     0.750     0.600         8
+        film      0.667     0.500     0.571        12
+    fragment      0.000     0.000     0.000         1
+
+    accuracy                          0.571        21
+   macro avg      0.389     0.417     0.390        21
+weighted avg      0.571     0.571     0.555        21
+
+
+=== GradBoost ===
+CV mean accuracy: 0.6172595520421607
+Test accuracy: 0.8095238095238095
+
+Classification report:
+              precision    recall  f1-score   support
+
+       fiber      1.000     0.625     0.769         8
+        film      0.750     1.000     0.857        12
+    fragment      0.000     0.000     0.000         1
+
+    accuracy                          0.810        21
+   macro avg      0.583     0.542     0.542        21
+weighted avg      0.810     0.810     0.783        21
+
+
+
+Mejor modelo: LinearSVM

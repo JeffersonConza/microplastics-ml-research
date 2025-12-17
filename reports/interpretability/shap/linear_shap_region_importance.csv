@@ -1,0 +1,5 @@
+region,low,high,importance_norm
+C-O_stretch,1000,1300,0.319929330682144
+fingerprint,600,1500,1.0
+aromatic_C-H,700,900,0.24181356055289246
+amide_bands,1500,1700,0.0016040113641374728

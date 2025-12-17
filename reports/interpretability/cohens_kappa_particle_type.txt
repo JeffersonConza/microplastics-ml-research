@@ -1,0 +1,28 @@
+FASE 4.3.2 – Cohen's kappa para tipo de partícula
+============================================================
+
+Definición de la métrica:
+  κ = (p_o - p_e) / (1 - p_e)
+
+donde:
+  p_o = proporción de acuerdo observado
+  p_e = proporción de acuerdo esperado por azar
+
+Accuracy (test): 1.0000
+Cohen's κ: 1.0000
+
+Matriz de confusión (orden de clases: fiber, film, fragment)
+[[ 8  0  0]
+ [ 0 12  0]
+ [ 0  0  1]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+       fiber      1.000     1.000     1.000         8
+        film      1.000     1.000     1.000        12
+    fragment      1.000     1.000     1.000         1
+
+    accuracy                          1.000        21
+   macro avg      1.000     1.000     1.000        21
+weighted avg      1.000     1.000     1.000        21
